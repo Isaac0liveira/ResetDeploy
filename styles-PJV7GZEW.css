@@ -1,0 +1,1 @@
+:root{--font-body: "Source Sans 3", Arial, sans-serif;--font-heading: "Montserrat", "Source Sans 3", Arial, sans-serif}body{font-family:var(--font-body);height:100vh;margin:0}h1,h2,h3,h4,h5,h6,.display-1,.display-2,.display-3,.display-4,.display-5,.display-6{font-family:var(--font-heading);font-weight:700}
